@@ -24,6 +24,19 @@ Rather than focusing on a single application or hardware setup, it is designed a
 
 Whether you are attending a DataX workshop, preparing a demonstration, evaluating DataX for a new application, or simply experimenting with the technology, this repository provides a practical starting point.
 
+## Claude Code plugins
+
+The repository is a Claude Code marketplace named `datax`. Each application is its own plugin, so
+you install only the ones you need:
+
+```bash
+claude plugin marketplace add analogdevicesinc/dataX-collaterals
+claude plugin install ad-r1m@datax       # AD-R1M robot: bringup, SLAM, Nav2, SLAM package integration
+claude plugin install t1l@datax          # 10BASE-T1L industrial demo bringup on the host Raspberry Pi
+```
+
+See each application's README for its requirements.
+
 ## About DataX
 
 The ADI DataX technology stack is a highly adaptable and open that bridges the gap between signal chains and applications. It connects applications to the physical world through industry-standard APIs, enabling portability across processing platforms and operating systems and easier integration into the customer’s ecosystem of choice.

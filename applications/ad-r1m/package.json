@@ -1,8 +1,8 @@
 {
-  "name": "@adi/datax-plugin",
+  "name": "@adi/ad-r1m-plugin",
   "version": "0.7.0",
   "private": true,
-  "description": "Runtime dependencies of the datax plugin's MCP servers (installed by Claude Code with the plugin)",
+  "description": "Runtime dependencies of the ad-r1m plugin's MCP servers (installed by Claude Code with the plugin)",
   "type": "module",
   "license": "Apache-2.0",
   "engines": { "node": ">=18" },

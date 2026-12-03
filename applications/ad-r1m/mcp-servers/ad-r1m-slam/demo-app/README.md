@@ -3,7 +3,7 @@
 A desktop control panel for SLAM and navigation on the
 [AD-R1M](https://github.com/analogdevicesinc/ad-r1m-ros2) robot. It drives the robot through the
 AD-R1M MCP server one folder up — the same tools Claude Code uses — and asks Claude to score SLAM
-packages and diagnose faults from the `datax` skills.
+packages and diagnose faults from the AD-R1M skills.
 
 ![The control panel in light theme](docs/screenshot-light.png)
 

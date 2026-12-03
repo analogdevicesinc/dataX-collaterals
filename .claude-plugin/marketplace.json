@@ -1,0 +1,19 @@
+{
+  "name": "datax",
+  "description": "Analog Devices DataX plugins for Claude Code. Each application in this repository is its own plugin: install only the ones you need.",
+  "owner": {
+    "name": "Analog Devices"
+  },
+  "plugins": [
+    {
+      "name": "ad-r1m",
+      "source": "./applications/ad-r1m",
+      "description": "Three skills and an MCP server that let Claude bring up an AD-R1M robot, run and tune RTAB-Map SLAM and Nav2 on it, and evaluate and integrate other ROS 2 SLAM packages"
+    },
+    {
+      "name": "t1l",
+      "source": "./applications/industrial-network/claude-code",
+      "description": "Lets Claude bring up the ADI 10BASE-T1L industrial demo on the host Raspberry Pi: configures the T1L interfaces, checks every board, starts the CN0575 server and the DataX Industrial GUI, and runs status checks and rollbacks"
+    }
+  ]
+}
