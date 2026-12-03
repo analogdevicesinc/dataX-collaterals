@@ -28,7 +28,7 @@ The templates the tools deploy (RTAB-Map, Nav2 point cloud, RViz layout) are in
 
 ## Install
 
-Installing the `datax` plugin starts this server. Claude Code installs its one dependency
+Installing the `ad-r1m` plugin starts this server. Claude Code installs its one dependency
 (`@modelcontextprotocol/sdk`, from the plugin's `package.json` and `package-lock.json`)
 into the installed plugin copy. On the PC it needs:
 
@@ -37,7 +37,7 @@ into the installed plugin copy. On the PC it needs:
 - For RViz: pixi, or native ROS 2 Humble with `rmw_zenoh_cpp`
 - For `kuiper_sd_card`: Linux with passwordless sudo for `dd`
 
-Without these only this server's tools fail; the other datax skills are unaffected.
+Without these only this server's tools fail; the other AD-R1M skills are unaffected.
 
 When developing from a local checkout (a directory marketplace runs the plugin from the
 source folder), install the dependency once:

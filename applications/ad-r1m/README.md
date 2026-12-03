@@ -38,9 +38,12 @@ On your PC:
 git clone https://github.com/analogdevicesinc/dataX-collaterals.git
 cd dataX-collaterals/applications/ad-r1m
 npm ci                                    # the MCP server's one dependency
-claude plugin marketplace add ./
-claude plugin install datax@datax-ad-r1m
+claude plugin marketplace add ../..           # the repository's datax marketplace
+claude plugin install ad-r1m@datax
 ```
+
+The `datax` marketplace lists each DataX application as its own plugin. Installing `ad-r1m`
+installs only this folder.
 
 Restart Claude Code, then ask for example "Connect to my AD-R1M at ad-r1m-42" or "Start mapping
 with RTAB-Map". The robot's SSH user and password default to the Kuiper defaults
@@ -53,7 +56,7 @@ with RTAB-Map". The robot's SSH user and password default to the Kuiper defaults
 | `skills/` | The three skills, their reference docs and the tested launch templates |
 | `mcp-servers/ad-r1m-slam/` | The MCP server ([README](mcp-servers/ad-r1m-slam/README.md)): `server.mjs`, `lib/`, and `scripts/` that run on the robot |
 | `mcp-servers/ad-r1m-slam/demo-app/` | Desktop control panel |
-| `.claude-plugin/`, `.mcp.json`, `package.json` | Plugin manifest, local marketplace, MCP server registration and dependency |
+| `.claude-plugin/`, `.mcp.json`, `package.json` | Plugin manifest, MCP server registration and dependency. The marketplace is at the repository root (`/.claude-plugin/marketplace.json`) |
 
 ## License
 

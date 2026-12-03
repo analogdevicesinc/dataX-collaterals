@@ -4,13 +4,13 @@ description: Brings up an AD-R1M robot - flashes the ADI Kuiper SD card, provisi
 license: Apache-2.0
 compatibility: Needs network access to reach the robot over SSH, download ADI Kuiper images and packages, and install pixi from pixi.sh. Needs sudo on the user's PC to install sshpass and to write the SD card.
 allowed-tools:
-  - mcp__plugin_datax_ad-r1m__connect_robot
-  - mcp__plugin_datax_ad-r1m__robot_status
-  - mcp__plugin_datax_ad-r1m__ros2_query
-  - mcp__plugin_datax_ad-r1m__restart
-  - mcp__plugin_datax_ad-r1m__robot_config
-  - mcp__plugin_datax_ad-r1m__collect_support_bundle
-  - mcp__plugin_datax_ad-r1m__rviz
+  - mcp__plugin_ad-r1m_robot__connect_robot
+  - mcp__plugin_ad-r1m_robot__robot_status
+  - mcp__plugin_ad-r1m_robot__ros2_query
+  - mcp__plugin_ad-r1m_robot__restart
+  - mcp__plugin_ad-r1m_robot__robot_config
+  - mcp__plugin_ad-r1m_robot__collect_support_bundle
+  - mcp__plugin_ad-r1m_robot__rviz
 metadata:
   displayName: AD-R1M Robot Bringup (ADI DataX™)
   program: datax

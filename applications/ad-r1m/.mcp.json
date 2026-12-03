@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "ad-r1m": {
+    "robot": {
       "command": "node",
       "args": [
         "${CLAUDE_PLUGIN_ROOT}/mcp-servers/ad-r1m-slam/server.mjs"

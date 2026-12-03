@@ -1,6 +1,6 @@
 {
-  "name": "datax",
-  "description": "ADI DataX skills and MCP server for the AD-R1M robot: bringup, SLAM, Nav2 and SLAM package integration",
+  "name": "ad-r1m",
+  "description": "Three skills and an MCP server that let Claude bring up an AD-R1M robot, run and tune RTAB-Map SLAM and Nav2 on it, and evaluate and integrate other ROS 2 SLAM packages",
   "version": "0.7.0",
   "author": {
     "name": "Analog Devices"
