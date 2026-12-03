@@ -1,0 +1,9 @@
+{
+  "name": "t1l",
+  "description": "Lets Claude bring up the ADI 10BASE-T1L industrial demo on the host Raspberry Pi: configures the T1L interfaces, checks every board, starts the CN0575 server and the DataX Industrial GUI, and runs status checks and rollbacks",
+  "version": "1.1.0",
+  "author": {
+    "name": "Analog Devices"
+  },
+  "license": "Apache-2.0"
+}

@@ -32,6 +32,7 @@ you install only the ones you need:
 ```bash
 claude plugin marketplace add analogdevicesinc/dataX-collaterals
 claude plugin install ad-r1m@datax       # AD-R1M robot: bringup, SLAM, Nav2, SLAM package integration
+claude plugin install t1l@datax          # 10BASE-T1L industrial demo bringup on the host Raspberry Pi
 ```
 
 See each application's README for its requirements.

@@ -53,7 +53,19 @@ You can't copy the SSH key until the T1L link has an address. You can also do it
 asks for it in step S5.
 
 ## 3. Install
-Copy the `skills/t1l-bringup` folder into `~/.claude/skills/` on the host RPi.
+**As a plugin (recommended)**, on the host RPi:
+```bash
+claude plugin marketplace add analogdevicesinc/dataX-collaterals
+claude plugin install t1l@datax
+```
+This installs only the T1L skill, not the other DataX plugins in the `datax` marketplace.
+Restart Claude Code and go to [4. Start](#4-start).
+
+Use the plugin or the manual copy, not both: with both, Claude Code loads two copies of the skill
+(`/t1l:t1l-bringup` and `/t1l-bringup`). To switch from a manual copy to the plugin, first remove
+it with `rm -rf ~/.claude/skills/t1l-bringup`.
+
+**Or copy the skill by hand:** copy the `skills/t1l-bringup` folder into `~/.claude/skills/` on the host RPi.
 In the commands below, replace:
 - `<user>`: the RPi login (`analog` on Kuiper);
 - `<host-rpi-ip>`: the host RPi's management IP;
@@ -92,6 +104,7 @@ Then type at the Claude prompt:
 
 You can also ask in plain words, such as "bring up the T1L demo".
 If `/t1l-bringup` is unknown, exit (`/exit`) and start `claude` again.
+Installed as a plugin, the skill's full name is `/t1l:t1l-bringup`.
 
 ## 5. What happens during a run
 The agent asks **4 questions**, one at a time. Everything else runs on its own.
