@@ -42,3 +42,9 @@ See each application's README for its requirements.
 The ADI DataX technology stack is a highly adaptable and open that bridges the gap between signal chains and applications. It connects applications to the physical world through industry-standard APIs, enabling portability across processing platforms and operating systems and easier integration into the customer’s ecosystem of choice.
 
 The examples in this repository focus on putting these concepts into practice. Each workshop or demo illustrates a particular DataX workflow, integration pattern, or application scenario that users can reproduce, modify, and extend.
+
+## License
+
+[Apache-2.0](LICENSE), unless a folder has its own `LICENSE` file, which then applies to that
+folder: `applications/industrial-network/` is BSD-3-Clause, except for its Claude Code skill
+(`claude-code/`), which declares Apache-2.0.
